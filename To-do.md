@@ -1,0 +1,4 @@
+* Fast check to see if processes have not changed since the last recorded info, disregarding running status. If no change, we don't need to recompute layout. 
+* Detect if layout is minimized, if so, don't recompute. 
+* Different colors for different users
+* Tests!
